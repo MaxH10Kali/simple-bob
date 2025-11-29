@@ -1,0 +1,8 @@
+pip
+discord.py
+openai
+flask
+requests
+yt-dlp
+python-dotenv
+aiohttp
